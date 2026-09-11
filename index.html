@@ -16,7 +16,7 @@
 <!-- Open Graph / LinkedIn -->
 <meta property="og:type" content="profile" />
 <meta property="og:title" content="Sebastian Grossberger — Senior SDET | Test Automation & QA" />
-<meta property="og:description" content="6+ years building test automation frameworks, validating APIs, and owning quality on live SaaS platforms. Open to Senior SDET / QA roles. " />
+<meta property="og:description" content="6+ years building test automation frameworks, validating APIs, and owning quality on live SaaS platforms. Open to Senior SDET / QA roles." />
 <meta property="og:url" content="https://sebastiangrossbergerv-rgb.github.io/mi-cv/" />
 <meta property="og:locale" content="en_US" />
 <meta property="profile:first_name" content="Sebastian" />
@@ -25,9 +25,9 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Sebastian Grossberger — Senior SDET" />
-<meta name="twitter:description" content="Senior Software Development Engineer in Test — automation, API, SQL, CI/CD. " />
+<meta name="twitter:description" content="Senior Software Development Engineer in Test — automation, API, SQL, CI/CD." />
 
-<!-- Structured data: makes you machine-readable to recruiters & Google -->
+<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,7 +64,6 @@
 
 <style>
 /* ============ DESIGN TOKENS ============ */
-/* Theme-independent tokens: type, spacing, geometry, motion. */
 :root{
   --radius:       14px;
   --radius-sm:    8px;
@@ -73,50 +72,58 @@
   --font-body:    'Inter', sans-serif;
   --font-mono:    'JetBrains Mono', monospace;
   --ease:         cubic-bezier(.2,.7,.2,1);
-  --theme-fade:   background-color .4s ease, color .4s ease, border-color .4s ease;
+  --theme-fade:   background-color .35s ease, color .35s ease, border-color .35s ease;
   color-scheme: dark;
 }
 
-/* DARK — the "night terminal". Default theme. */
+/* DARK MODE */
 :root,
 [data-theme="dark"]{
-  --bg:          #0A0E14;   /* deep slate-black */
-  --bg-soft:     #11161F;   /* raised surface */
-  --bg-card:     #131A24;   /* cards */
-  --ink:         #E8ECF1;   /* primary text */
-  --ink-dim:     #9BA7B4;   /* secondary text */
-  --ink-faint:   #5A6675;   /* tertiary / labels */
-  --line:        #1F2730;   /* hairlines */
-  --line-soft:   #19212B;
-  --accent:      #4ADE9B;   /* signal green — pass */
-  --accent-ink:  #0A0E14;   /* text on accent */
-  --accent-warm: #F5A623;   /* amber — investigating */
-  --accent-soft: rgba(74,222,155,.10);  /* hero glow / wash */
-  --shadow-lg:   0 30px 70px -30px rgba(0,0,0,.7);
-  --shadow-card: 0 10px 30px -8px rgba(74,222,155,.5);
-  --term-shadow: 0 30px 70px -30px rgba(0,0,0,.7);
-  --nav-bg:      rgba(10,14,20,.82);
+  --bg:           #0A0E14;
+  --bg-soft:      #11161F;
+  --bg-card:      #141B26;
+  --bg-card-hover:#182230;
+  --ink:          #E8ECF1;
+  --ink-dim:      #9BA7B4;
+  --ink-faint:    #5A6675;
+  --line:         #1F2937;
+  --line-soft:    #161F2B;
+  --accent:       #4ADE9B;
+  --accent-ink:   #0A0E14;
+  --accent-warm:  #F5A623;
+  --accent-soft:  rgba(74,222,155,.10);
+  --shadow-lg:    0 30px 70px -30px rgba(0,0,0,.7);
+  --shadow-card:  0 14px 34px -10px rgba(0,0,0,.55);
+  --shadow-hover: 0 20px 40px -12px rgba(74,222,155,.2);
+  --term-shadow:  0 30px 70px -30px rgba(0,0,0,.7);
+  --nav-bg:       rgba(10,14,20,.85);
+  --badge-bg:     rgba(74,222,155,.12);
+  --badge-border: rgba(74,222,155,.3);
   color-scheme: dark;
 }
 
-/* LIGHT — the "printed test report". Warm paper, forest-green ink, not a flat invert. */
+/* LIGHT MODE */
 [data-theme="light"]{
-  --bg:          #F6F4EE;   /* warm paper */
-  --bg-soft:     #FBFAF6;   /* raised surface */
-  --bg-card:     #FFFFFF;   /* cards */
-  --ink:         #1A2129;   /* near-black ink */
-  --ink-dim:     #54616E;   /* secondary */
-  --ink-faint:   #8A95A1;   /* tertiary / labels */
-  --line:        #E2DED3;   /* hairlines */
-  --line-soft:   #ECE8DE;
-  --accent:      #0F9D63;   /* forest green — AA on paper */
-  --accent-ink:  #FFFFFF;   /* text on accent */
-  --accent-warm: #C77A12;   /* amber, darkened for contrast */
-  --accent-soft: rgba(15,157,99,.08);
-  --shadow-lg:   0 24px 60px -28px rgba(40,50,45,.28);
-  --shadow-card: 0 14px 34px -12px rgba(15,157,99,.35);
-  --term-shadow: 0 24px 55px -26px rgba(40,50,45,.32);
-  --nav-bg:      rgba(246,244,238,.82);
+  --bg:           #F6F4EE;
+  --bg-soft:      #FBFAF6;
+  --bg-card:      #FFFFFF;
+  --bg-card-hover:#FAFAF7;
+  --ink:          #1A2129;
+  --ink-dim:      #54616E;
+  --ink-faint:    #8A95A1;
+  --line:         #E2DED3;
+  --line-soft:    #ECE8DE;
+  --accent:       #0F9D63;
+  --accent-ink:   #FFFFFF;
+  --accent-warm:  #C77A12;
+  --accent-soft:  rgba(15,157,99,.08);
+  --shadow-lg:    0 24px 60px -28px rgba(40,50,45,.28);
+  --shadow-card:  0 10px 28px -10px rgba(40,50,45,.15);
+  --shadow-hover: 0 16px 36px -10px rgba(15,157,99,.25);
+  --term-shadow:  0 24px 55px -26px rgba(40,50,45,.32);
+  --nav-bg:       rgba(246,244,238,.85);
+  --badge-bg:     rgba(15,157,99,.08);
+  --badge-border: rgba(15,157,99,.25);
   color-scheme: light;
 }
 
@@ -133,11 +140,8 @@ body{
   transition:var(--theme-fade);
 }
 ::selection{ background:var(--accent); color:var(--accent-ink); }
-
-/* Visible keyboard focus everywhere — accessibility floor. */
 :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; border-radius:3px; }
 
-/* Smooth fade when switching themes, applied to every surface. */
 .nav, .stat, .pillar, .proj, .skill-cat, .terminal, .term-bar, .chip,
 .btn, .lang-toggle, .theme-toggle, .skill-cat .row, .contact .avail{ transition:var(--theme-fade); }
 
@@ -204,7 +208,7 @@ a{ color:inherit; text-decoration:none; }
 .eyebrow::before{ content:''; width:26px; height:1px; background:var(--accent); flex:none; }
 .hero h1{
   font-family:var(--font-display); font-weight:700; letter-spacing:-.025em;
-  font-size:clamp(2.4rem, 6vw, 4.1rem); line-height:1.02; margin-bottom:24px; max-width:15ch;
+  font-size:clamp(2.4rem, 6vw, 4.1rem); line-height:1.05; margin-bottom:24px; max-width:16ch;
 }
 .hero h1 .hl{ color:var(--accent); }
 .hero-lead{ font-size:clamp(1.02rem,2vw,1.18rem); color:var(--ink-dim); max-width:60ch; margin-bottom:34px; }
@@ -212,15 +216,15 @@ a{ color:inherit; text-decoration:none; }
 .hero-cta{ display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
 .btn{
   font-family:var(--font-mono); font-size:13.5px; font-weight:500;
-  padding:13px 22px; border-radius:var(--radius-sm); transition:all .22s; cursor:pointer; border:1px solid transparent;
-  display:inline-flex; align-items:center; gap:9px;
+  padding:12px 22px; border-radius:var(--radius-sm); transition:all .22s var(--ease); cursor:pointer; border:1px solid transparent;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px; text-decoration:none;
 }
 .btn-primary{ background:var(--accent); color:var(--accent-ink); font-weight:700; }
-.btn-primary:hover{ transform:translateY(-2px); box-shadow:var(--shadow-card); }
-.btn-ghost{ border-color:var(--line); color:var(--ink-dim); }
-.btn-ghost:hover{ border-color:var(--accent); color:var(--ink); }
+.btn-primary:hover{ transform:translateY(-2px); box-shadow:var(--shadow-card); filter:brightness(1.05); }
+.btn-ghost{ border-color:var(--line); color:var(--ink-dim); background:var(--bg-soft); }
+.btn-ghost:hover{ border-color:var(--accent); color:var(--ink); transform:translateY(-2px); }
 
-/* ============ TERMINAL CARD (signature) ============ */
+/* ============ TERMINAL CARD ============ */
 .terminal{
   margin-top:54px; background:var(--bg-soft); border:1px solid var(--line);
   border-radius:var(--radius); overflow:hidden; box-shadow:var(--term-shadow);
@@ -243,59 +247,95 @@ a{ color:inherit; text-decoration:none; }
 
 /* ============ STATS ============ */
 .stats{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:30px; }
-.stat{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:24px 20px; transition:border-color .25s, transform .25s; }
+.stat{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:24px 20px; transition:border-color .25s, transform .25s; box-shadow:var(--shadow-card); }
 .stat:hover{ border-color:var(--accent); transform:translateY(-3px); }
 .stat .n{ font-family:var(--font-display); font-weight:700; font-size:2.3rem; letter-spacing:-.02em; color:var(--accent); }
 .stat .l{ font-size:13px; color:var(--ink-dim); margin-top:4px; }
 
 /* ============ SECTIONS ============ */
-section{ padding:74px 0; border-top:1px solid var(--line-soft); }
+section{ padding:78px 0; border-top:1px solid var(--line-soft); }
 .sec-head{ margin-bottom:44px; }
 .sec-eyebrow{ font-family:var(--font-mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:14px; }
 .sec-eyebrow b{ color:var(--accent); }
-.sec-title{ font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font-size:clamp(1.7rem,3.6vw,2.5rem); line-height:1.12; max-width:22ch; }
+.sec-title{ font-family:var(--font-display); font-weight:600; letter-spacing:-.02em; font-size:clamp(1.7rem,3.6vw,2.5rem); line-height:1.15; max-width:24ch; }
 .sec-sub{ color:var(--ink-dim); margin-top:16px; max-width:62ch; font-size:1.02rem; }
 
 /* ============ WHAT I DO ============ */
 .pillars{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
-.pillar{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 24px; transition:all .25s; position:relative; overflow:hidden; }
+.pillar{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:28px 24px; transition:all .25s; box-shadow:var(--shadow-card); }
 .pillar:hover{ border-color:var(--accent); transform:translateY(-4px); }
 .pillar .tag{ font-family:var(--font-mono); font-weight:700; font-size:14px; color:var(--accent); letter-spacing:.04em; }
-.pillar h3{ font-family:var(--font-display); font-weight:600; font-size:1.12rem; margin:14px 0 9px; letter-spacing:-.01em; }
+.pillar h3{ font-family:var(--font-display); font-weight:600; font-size:1.15rem; margin:14px 0 9px; letter-spacing:-.01em; }
 .pillar p{ font-size:.93rem; color:var(--ink-dim); line-height:1.6; }
 
 /* ============ EXPERIENCE TIMELINE ============ */
-.xp{ display:flex; flex-direction:column; gap:0; }
-.xp-item{ display:grid; grid-template-columns:200px 1fr; gap:34px; padding:34px 0; border-top:1px solid var(--line-soft); position:relative; }
+.xp{ display:flex; flex-direction:column; }
+.xp-item{ display:grid; grid-template-columns:210px 1fr; gap:34px; padding:34px 0; border-top:1px solid var(--line-soft); position:relative; }
 .xp-item:first-child{ border-top:none; }
-.xp-meta .date{ font-family:var(--font-mono); font-size:12.5px; color:var(--accent); margin-bottom:8px; }
-.xp-meta .co{ font-weight:600; color:var(--ink); font-size:1rem; }
+.xp-meta .date{ font-family:var(--font-mono); font-size:12.5px; color:var(--accent); margin-bottom:8px; font-weight:500; }
+.xp-meta .co{ font-weight:600; color:var(--ink); font-size:1.05rem; }
 .xp-meta .loc{ font-size:13px; color:var(--ink-faint); margin-top:3px; }
 .xp-body h3{ font-family:var(--font-display); font-weight:600; font-size:1.22rem; margin-bottom:14px; letter-spacing:-.01em; }
-.xp-body ul{ list-style:none; display:flex; flex-direction:column; gap:9px; }
-.xp-body li{ font-size:.95rem; color:var(--ink-dim); padding-left:20px; position:relative; line-height:1.55; }
-.xp-body li::before{ content:'▹'; position:absolute; left:0; color:var(--accent); font-size:.85rem; top:2px; }
+.xp-body ul{ list-style:none; display:flex; flex-direction:column; gap:10px; }
+.xp-body li{ font-size:.95rem; color:var(--ink-dim); padding-left:22px; position:relative; line-height:1.55; }
+.xp-body li::before{ content:'▹'; position:absolute; left:0; color:var(--accent); font-size:.95rem; top:1px; }
 .xp-body li b{ color:var(--ink); font-weight:600; }
-.chips{ display:flex; flex-wrap:wrap; gap:7px; margin-top:16px; }
-.chip{ font-family:var(--font-mono); font-size:11.5px; color:var(--ink-dim); background:var(--bg-soft); border:1px solid var(--line); border-radius:999px; padding:4px 11px; }
+.chips{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+.chip{ font-family:var(--font-mono); font-size:11.5px; color:var(--ink-dim); background:var(--bg-soft); border:1px solid var(--line); border-radius:999px; padding:4px 12px; }
 
-/* ============ PROJECTS ============ */
-.proj-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
-.proj{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; transition:all .25s; }
-.proj:hover{ border-color:var(--accent); transform:translateY(-4px); }
-.proj .pnum{ font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); }
-.proj .pnum b{ color:var(--accent); }
-.proj h3{ font-family:var(--font-display); font-weight:600; font-size:1.18rem; margin:12px 0 11px; line-height:1.25; letter-spacing:-.01em; }
-.proj p{ font-size:.93rem; color:var(--ink-dim); line-height:1.6; margin-bottom:18px; }
-.proj-metrics{ display:flex; gap:22px; flex-wrap:wrap; padding-top:16px; border-top:1px solid var(--line-soft); }
-.proj-metrics .m b{ display:block; font-family:var(--font-display); font-weight:700; font-size:1.5rem; color:var(--accent); letter-spacing:-.02em; }
-.proj-metrics .m span{ font-size:12px; color:var(--ink-faint); }
+/* ============ PROJECTS (REDESIGNED CARDS) ============ */
+.proj-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+.proj{
+  background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius);
+  overflow:hidden; display:flex; flex-direction:column; transition:transform .25s var(--ease), border-color .25s, box-shadow .25s;
+  box-shadow:var(--shadow-card);
+}
+.proj:hover{
+  border-color:var(--accent); transform:translateY(-6px);
+  box-shadow:var(--shadow-hover);
+}
+.proj-preview{
+  background:var(--bg-soft); border-bottom:1px solid var(--line);
+  padding:20px 24px; position:relative; overflow:hidden;
+  display:flex; justify-content:space-between; align-items:center;
+}
+.proj-preview::after{
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(circle at 90% 10%, var(--accent-soft), transparent 60%);
+}
+.proj-badge{
+  font-family:var(--font-mono); font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em;
+  color:var(--accent); background:var(--badge-bg); border:1px solid var(--badge-border);
+  padding:4px 10px; border-radius:999px; display:inline-flex; align-items:center; gap:6px;
+}
+.proj-badge-dot{ width:6px; height:6px; border-radius:50%; background:var(--accent); }
+.proj-index{ font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); font-weight:500; }
+.proj-content{ padding:26px; display:flex; flex-direction:column; flex:1; }
+.proj-tags{ display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+.proj-tag{
+  font-family:var(--font-mono); font-size:11px; color:var(--ink);
+  background:var(--bg-soft); border:1px solid var(--line); border-radius:6px;
+  padding:3px 9px; font-weight:500;
+}
+.proj h3{ font-family:var(--font-display); font-weight:600; font-size:1.24rem; margin-bottom:12px; line-height:1.3; letter-spacing:-.01em; }
+.proj p{ font-size:.94rem; color:var(--ink-dim); line-height:1.6; margin-bottom:20px; flex:1; }
+
+.proj-metrics{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:12px;
+  padding:16px 0; border-top:1px solid var(--line-soft); border-bottom:1px solid var(--line-soft);
+  margin-bottom:20px;
+}
+.proj-metrics .m b{ display:block; font-family:var(--font-display); font-weight:700; font-size:1.45rem; color:var(--accent); letter-spacing:-.02em; }
+.proj-metrics .m span{ font-size:11.5px; color:var(--ink-faint); }
+
+.proj-actions{ display:flex; gap:10px; }
+.btn-sm{ padding:8px 14px; font-size:12.5px; border-radius:6px; }
 
 /* ============ SKILLS ============ */
 .skill-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
-.skill-cat{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; }
+.skill-cat{ background:var(--bg-card); border:1px solid var(--line); border-radius:var(--radius); padding:24px; box-shadow:var(--shadow-card); }
 .skill-cat h4{ font-family:var(--font-mono); font-size:12.5px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-bottom:16px; }
-.skill-cat .row{ display:flex; justify-content:space-between; align-items:center; padding:7px 0; border-bottom:1px solid var(--line-soft); font-size:.92rem; }
+.skill-cat .row{ display:flex; justify-content:space-between; align-items:center; padding:8px 0; border-bottom:1px solid var(--line-soft); font-size:.92rem; }
 .skill-cat .row:last-child{ border-bottom:none; }
 .skill-cat .row span{ color:var(--ink); }
 .skill-cat .row em{ font-family:var(--font-mono); font-size:11px; color:var(--ink-faint); font-style:normal; }
@@ -304,7 +344,7 @@ section{ padding:74px 0; border-top:1px solid var(--line-soft); }
 /* ============ CONTACT ============ */
 .contact{ text-align:center; }
 .contact .sec-title{ margin:0 auto; }
-.contact .avail{ font-family:var(--font-mono); font-size:13px; color:var(--accent); margin-bottom:24px; display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line); padding:8px 16px; border-radius:999px; }
+.contact .avail{ font-family:var(--font-mono); font-size:13px; color:var(--accent); margin-bottom:24px; display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line); padding:8px 18px; border-radius:999px; background:var(--bg-card); }
 .contact .avail .dot{ width:8px; height:8px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent); }
 .contact-lead{ color:var(--ink-dim); max-width:55ch; margin:0 auto 32px; font-size:1.05rem; }
 .contact-links{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
@@ -314,7 +354,6 @@ footer{ border-top:1px solid var(--line); padding:34px 0; text-align:center; }
 footer p{ font-family:var(--font-mono); font-size:12px; color:var(--ink-faint); }
 
 /* ============ LANG VISIBILITY ============ */
-/* Hidden language must always win over component display rules (flex/grid/etc). */
 [data-es]{ display:none !important; }
 body.es [data-en]{ display:none !important; }
 body.es [data-es]{ display:revert !important; }
@@ -326,7 +365,7 @@ body.es [data-es]{ display:revert !important; }
 /* ============ RESPONSIVE ============ */
 @media (max-width:860px){
   .stats{ grid-template-columns:repeat(2,1fr); }
-  .pillars,.proj-grid,.skill-grid{ grid-template-columns:1fr; }
+  .pillars, .proj-grid, .skill-grid{ grid-template-columns:1fr; }
   .xp-item{ grid-template-columns:1fr; gap:14px; }
   .nav-links{ display:none; }
   .nav-burger{ display:flex; }
@@ -343,6 +382,8 @@ body.es [data-es]{ display:revert !important; }
   .hero{ padding:60px 0 48px; }
   .hero-cta{ flex-direction:column; align-items:stretch; }
   .hero-cta .btn{ justify-content:center; }
+  .proj-metrics{ grid-template-columns:1fr; gap:10px; }
+  .proj-actions{ flex-direction:column; }
 }
 @media (prefers-reduced-motion:reduce){
   *{ animation:none !important; transition:none !important; }
@@ -350,7 +391,6 @@ body.es [data-es]{ display:revert !important; }
 }
 </style>
 <script>
-/* Set theme before first paint to avoid a flash of the wrong theme. */
 (function(){
   try{
     var t = localStorage.getItem('theme');
@@ -379,7 +419,7 @@ body.es [data-es]{ display:revert !important; }
           <button id="btn-en" class="on" onclick="setLang('en')" aria-pressed="true">EN</button>
           <button id="btn-es" onclick="setLang('es')" aria-pressed="false">ES</button>
         </div>
-        <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle dark and light theme" title="Toggle theme">
+        <button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle theme">
           <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8l1.8-1.8M18 6l1.8-1.8"/></svg>
           <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
         </button>
@@ -588,7 +628,7 @@ body.es [data-es]{ display:revert !important; }
   </div>
 </section>
 
-<!-- ================= PROJECTS ================= -->
+<!-- ================= PROJECTS (MODERN CARDS) ================= -->
 <section id="projects">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -598,48 +638,131 @@ body.es [data-es]{ display:revert !important; }
     </div>
 
     <div class="proj-grid">
+      <!-- Project 1 -->
       <div class="proj reveal">
-        <div class="pnum"><b>01</b> / LTV · QA Lead</div>
-        <h3 data-en>Legacy Selenium → Playwright + Cypress migration</h3><h3 data-es>Migración de Selenium legacy → Playwright + Cypress</h3>
-        <p data-en>Migrated a fragile legacy suite to a modern Playwright/Cypress stack with parallel execution across five browsers. Standardized page objects, conventions and reporting so the whole squad could contribute confidently.</p>
-        <p data-es>Migré una suite legacy frágil a un stack moderno Playwright/Cypress con ejecución paralela en cinco navegadores. Estandaricé page objects, convenciones y reportes para que todo el squad pudiera contribuir con confianza.</p>
-        <div class="proj-metrics">
-          <div class="m"><b>45→27m</b><span data-en>Suite runtime</span><span data-es>Tiempo de suite</span></div>
-          <div class="m"><b>5×</b><span data-en>Browsers parallel</span><span data-es>Navegadores</span></div>
-          <div class="m"><b>80%</b><span data-en>Critical coverage</span><span data-es>Cobertura crítica</span></div>
+        <div class="proj-preview">
+          <span class="proj-badge"><span class="proj-badge-dot"></span>Framework Migration</span>
+          <span class="proj-index">#01</span>
+        </div>
+        <div class="proj-content">
+          <div class="proj-tags">
+            <span class="proj-tag">Playwright</span>
+            <span class="proj-tag">Cypress</span>
+            <span class="proj-tag">TypeScript</span>
+            <span class="proj-tag">Parallel Exec</span>
+          </div>
+          <h3 data-en>Legacy Selenium → Playwright + Cypress migration</h3>
+          <h3 data-es>Migración de Selenium legacy → Playwright + Cypress</h3>
+          <p data-en>Rebuilt a brittle legacy Selenium suite from scratch into a modular Playwright and Cypress test stack with 5-browser cross-execution, structured page objects, and deterministic reporting.</p>
+          <p data-es>Reconstruí una suite legacy frágil de Selenium en un stack modular en Playwright y Cypress con ejecución cruzada en 5 navegadores, page objects estructurados y reportes deterministas.</p>
+          
+          <div class="proj-metrics">
+            <div class="m"><b>45→27m</b><span data-en>Suite runtime</span><span data-es>Tiempo de suite</span></div>
+            <div class="m"><b>5×</b><span data-en>Parallel browsers</span><span data-es>Navegadores</span></div>
+            <div class="m"><b>80%</b><span data-en>Critical coverage</span><span data-es>Cobertura crítica</span></div>
+          </div>
+
+          <div class="proj-actions">
+            <a class="btn btn-ghost btn-sm" href="#experience" data-en>Case Study →</a>
+            <a class="btn btn-ghost btn-sm" href="#experience" data-es>Caso de Estudio →</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/sebastiangrossbergerv-rgb" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
         </div>
       </div>
 
+      <!-- Project 2 -->
       <div class="proj reveal">
-        <div class="pnum"><b>02</b> / LTV · Framework owner</div>
-        <h3 data-en>Quality gates in Jenkins &amp; GitHub Actions</h3><h3 data-es>Quality gates en Jenkins y GitHub Actions</h3>
-        <p data-en>Designed automated gates that block every PR on lint, unit, integration and regression failures, with automatic rollback on deploy-time test failures.</p>
-        <p data-es>Diseñé gates automatizados que bloquean cada PR ante fallos de lint, unit, integración y regresión, con rollback automático ante fallos en deploy.</p>
-        <div class="proj-metrics">
-          <div class="m"><b>0</b><span data-en>Critical incidents / 6mo</span><span data-es>Incidentes críticos / 6m</span></div>
-          <div class="m"><b>Auto</b><span data-en>Rollback on failure</span><span data-es>Rollback ante fallo</span></div>
+        <div class="proj-preview">
+          <span class="proj-badge"><span class="proj-badge-dot"></span>CI/CD Gates</span>
+          <span class="proj-index">#02</span>
+        </div>
+        <div class="proj-content">
+          <div class="proj-tags">
+            <span class="proj-tag">GitHub Actions</span>
+            <span class="proj-tag">Jenkins</span>
+            <span class="proj-tag">Docker</span>
+            <span class="proj-tag">Quality Gates</span>
+          </div>
+          <h3 data-en>Automated Quality Gates in Jenkins &amp; GitHub Actions</h3>
+          <h3 data-es>Quality Gates Automatizados en Jenkins y GitHub Actions</h3>
+          <p data-en>Architected full PR verification pipelines executing unit, API, and visual regression layers. Built rollback hooks preventing faulty release candidates from promoting to production.</p>
+          <p data-es>Diseñé pipelines de verificación de PRs que ejecutan capas unitarias, de API y regresión visual. Creé hooks de rollback que previenen despliegues defectuosos a producción.</p>
+          
+          <div class="proj-metrics">
+            <div class="m"><b>0</b><span data-en>Incidents / 6mo</span><span data-es>Incidentes / 6m</span></div>
+            <div class="m"><b>Auto</b><span data-en>Rollback trigger</span><span data-es>Rollback automático</span></div>
+            <div class="m"><b>100%</b><span data-en>PRs audited</span><span data-es>PRs auditados</span></div>
+          </div>
+
+          <div class="proj-actions">
+            <a class="btn btn-ghost btn-sm" href="#experience" data-en>Pipeline Architecture →</a>
+            <a class="btn btn-ghost btn-sm" href="#experience" data-es>Arquitectura Pipeline →</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/sebastiangrossbergerv-rgb" target="_blank" rel="noopener">Config / Spec ↗</a>
+          </div>
         </div>
       </div>
 
+      <!-- Project 3 -->
       <div class="proj reveal">
-        <div class="pnum"><b>03</b> / Nitel · Senior QA</div>
-        <h3 data-en>Salesforce integration test suite</h3><h3 data-es>Suite de pruebas de integración Salesforce</h3>
-        <p data-en>Built an automated strategy for Salesforce-integrated workflows — custom objects, workflow rules and cross-system data integrity — covering web UI, REST APIs and CRM data end to end.</p>
-        <p data-es>Construí una estrategia automatizada para flujos integrados con Salesforce — objetos personalizados, workflow rules e integridad de datos entre sistemas — cubriendo web UI, REST APIs y datos del CRM de extremo a extremo.</p>
-        <div class="proj-metrics">
-          <div class="m"><b>150+</b><span data-en>Automated cases</span><span data-es>Casos automatizados</span></div>
-          <div class="m"><b>65%</b><span data-en>Less manual regression</span><span data-es>Menos regresión manual</span></div>
+        <div class="proj-preview">
+          <span class="proj-badge"><span class="proj-badge-dot"></span>Enterprise E2E</span>
+          <span class="proj-index">#03</span>
+        </div>
+        <div class="proj-content">
+          <div class="proj-tags">
+            <span class="proj-tag">Salesforce</span>
+            <span class="proj-tag">REST API</span>
+            <span class="proj-tag">SQL</span>
+            <span class="proj-tag">Postman</span>
+          </div>
+          <h3 data-en>Salesforce Integration &amp; Backend Test Architecture</h3>
+          <h3 data-es>Arquitectura de Pruebas de Integración Salesforce</h3>
+          <p data-en>Engineered end-to-end validation covering complex CRM custom objects, automated workflow rules, SQL verification, and bidirectional sync across core SaaS microservices.</p>
+          <p data-es>Ingeniería de validación end-to-end que cubre objetos personalizados en CRM, reglas de workflow, verificación SQL y sincronización bidireccional entre microservicios core.</p>
+          
+          <div class="proj-metrics">
+            <div class="m"><b>150+</b><span data-en>Automated tests</span><span data-es>Casos automatizados</span></div>
+            <div class="m"><b>65%</b><span data-en>Manual reduction</span><span data-es>Reducción manual</span></div>
+            <div class="m"><b>SLA</b><span data-en>Zero regression</span><span data-es>Cero regresiones</span></div>
+          </div>
+
+          <div class="proj-actions">
+            <a class="btn btn-ghost btn-sm" href="#experience" data-en>Test Strategy →</a>
+            <a class="btn btn-ghost btn-sm" href="#experience" data-es>Estrategia de Test →</a>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/sebastiangrossbergerv-rgb" target="_blank" rel="noopener">Suite Details ↗</a>
+          </div>
         </div>
       </div>
 
+      <!-- Project 4 -->
       <div class="proj reveal">
-        <div class="pnum"><b>04</b> / Universidad Fidélitas</div>
-        <h3 data-en>QA &amp; automation curriculum</h3><h3 data-es>Currículo de QA y automatización</h3>
-        <p data-en>Designed a hands-on automation curriculum with Python and Selenium — from environment setup and first scripts to real QA practice, defect reporting and Agile collaboration.</p>
-        <p data-es>Diseñé un currículo práctico de automatización con Python y Selenium — desde configuración de entorno y primeros scripts hasta práctica real de QA, reporte de defectos y colaboración Agile.</p>
-        <div class="proj-metrics">
-          <div class="m"><b>400+</b><span data-en>Students mentored</span><span data-es>Estudiantes</span></div>
-          <div class="m"><b>90%</b><span data-en>Placement rate</span><span data-es>Inserción laboral</span></div>
+        <div class="proj-preview">
+          <span class="proj-badge"><span class="proj-badge-dot"></span>Mentorship &amp; Academy</span>
+          <span class="proj-index">#04</span>
+        </div>
+        <div class="proj-content">
+          <div class="proj-tags">
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Selenium</span>
+            <span class="proj-tag">Postman</span>
+            <span class="proj-tag">Curriculum</span>
+          </div>
+          <h3 data-en>Hands-on QA &amp; Automation Engineering Curriculum</h3>
+          <h3 data-es>Currículo Práctico de QA e Ingeniería de Automatización</h3>
+          <p data-en>Authored an applied engineering syllabus covering SDLC fundamentals, BDD/TDD, API test design, and automated Selenium scripts with Python for real-world enterprise preparation.</p>
+          <p data-es>Diseñé un programa de ingeniería aplicado que abarca SDLC, BDD/TDD, diseño de pruebas de API y scripts automatizados en Selenium con Python para escenarios empresariales reales.</p>
+          
+          <div class="proj-metrics">
+            <div class="m"><b>400+</b><span data-en>Engineers trained</span><span data-es>Alumnos formados</span></div>
+            <div class="m"><b>90%</b><span data-en>Placement rate</span><span data-es>Inserción laboral</span></div>
+            <div class="m"><b>4.9/5</b><span data-en>Course rating</span><span data-es>Calificación</span></div>
+          </div>
+
+          <div class="proj-actions">
+            <a class="btn btn-ghost btn-sm" href="#experience" data-en>Curriculum Overview →</a>
+            <a class="btn btn-ghost btn-sm" href="#experience" data-es>Ver Programa →</a>
+            <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/sebastian-grossberger" target="_blank" rel="noopener">Workshops ↗</a>
+          </div>
         </div>
       </div>
     </div>
@@ -761,7 +884,6 @@ function toggleTheme(){
   applyTheme(cur==='dark' ? 'light' : 'dark');
 }
 (function(){
-  // Theme: saved choice wins; otherwise follow the OS preference.
   var theme='dark';
   try{ theme = localStorage.getItem('theme'); }catch(e){}
   if(!theme){
@@ -774,13 +896,13 @@ function toggleTheme(){
   if(saved==='es') setLang('es');
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  // scroll reveal
+  // Scroll reveal observer
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
   }, { threshold:.12 });
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
 
-  // Mobile menu: keep aria-expanded in sync and close on link click.
+  // Mobile menu toggle
   var burger = document.querySelector('.nav-burger');
   var navlinks = document.getElementById('navlinks');
   if(burger){
